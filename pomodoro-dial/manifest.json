@@ -1,9 +1,0 @@
-{
-  "id": "pomodoro-dial",
-  "name": "Pomodoro Dial",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "Pomodoro timer with a kitchen-dial interface, daily stats, session log and Persian (RTL) support.",
-  "author": "yasinaziziclud-rgb"
-  "isDesktopOnly": false
-}
